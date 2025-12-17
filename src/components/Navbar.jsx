@@ -23,12 +23,12 @@ export default function Navbar() {
             About Us
           </NavLink>
 
-          <NavLink
+          {/* <NavLink
             to="/internships"
             className={({ isActive }) => (isActive ? "active" : "")}
           >
             Internships
-          </NavLink>
+          </NavLink> */}
 
           <NavLink
             to="/contact"

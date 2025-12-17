@@ -13,9 +13,9 @@ export default function Home() {
         </p>
 
         <div className="homeShortRow">
-          <Link className="internBtn" to="/internships">
+          {/* <Link className="internBtn" to="/internships">
             View Internships
-          </Link>
+          </Link> */}
           <Link className="teamBtn" to="/about-us">
             Meet the Team
           </Link>

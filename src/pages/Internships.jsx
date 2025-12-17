@@ -1,24 +1,24 @@
 import { useMemo, useState } from "react";
 
 const opportunities = [
-//   {
-//     id: "swe-intern",
-//     title: "Software Engineering Intern",
-//     location: "Remote / Hybrid",
-//     summary: "Work on product features, bug fixes, and performance improvements.",
-//   },
-//   {
-//     id: "data-intern",
-//     title: "Data / Analytics Intern",
-//     location: "Remote",
-//     summary: "Help us measure what matters and turn data into product decisions.",
-//   },
-  {
-    id: "marketing-intern",
-    title: "Marketing Intern",
-    location: "Chicago / Remote",
-    summary: "Content, community, and growth experiments with real ownership.",
-  },
+  // {
+  //   id: "swe-intern",
+  //   title: "Software Engineering Intern",
+  //   location: "Remote / Hybrid",
+  //   summary: "Work on product features, bug fixes, and performance improvements.",
+  // },
+  // {
+  //   id: "data-intern",
+  //   title: "Data / Analytics Intern",
+  //   location: "Remote",
+  //   summary: "Help us measure what matters and turn data into product decisions.",
+  // },
+  // {
+  //   id: "marketing-intern",
+  //   title: "Marketing Intern",
+  //   location: "Chicago / Remote",
+  //   summary: "Content, community, and growth experiments with real ownership.",
+  // },
 ];
 
 export default function Internships() {
